@@ -29,7 +29,7 @@ AI-генератор и массовый публикатор оформлен�
 - Несколько стилей оформления (Standard, Modern, SEO, Social, Unique) и авто-ротация
 - Массовая публикация статей и управление архивом публикаций
 - Полностью inline-меню с чистыми переходами (удаление старых сообщений), RU / EN
-- Подписочная модель, оплата и встроенная админ-панель
+- Подписочная модель, настраиваемые тарифы, оплата и встроенная админ-панель
 
 ### Заказать такого же бота или купить готовое решение
 
@@ -55,7 +55,7 @@ AI article generator and bulk Telegraph publisher right inside Telegram.
 - Multiple formatting styles (Standard, Modern, SEO, Social, Unique) with auto-rotation
 - Bulk publishing mode and full published-articles archive
 - Pure inline navigation with clean message transitions, RU / EN interface
-- Built-in subscription billing and admin dashboard
+- Configurable subscription plans, billing, and admin dashboard
 
 ### Order a Similar Bot or Buy Turnkey
 
